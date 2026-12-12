@@ -1,1 +1,1 @@
-gearcoleco https://github.com/drhelius/Gearcoleco/archive/8e86678387d0818e87a5b437d74390bf2ad82596.tar.gz
+gearcoleco https://github.com/drhelius/Gearcoleco/archive/c6412a616329fbf01cc5229d7f88db0a04993bb6.tar.gz
